@@ -1,0 +1,1159 @@
+{
+  "deploymentVersion": "v0.38",
+  "gameBuild": "v0.37",
+  "gameStatus": "20일차 작업본 / 마지막 전체 검증 완료본 v0.36",
+  "repository": "https://github.com/jeoungan/with_you",
+  "site": "https://jeoungan.github.io/with_you/",
+  "files": [
+    {
+      "path": "art-direction.css",
+      "bytes": 8509,
+      "sha256": "e115d55412a56034cf71d164e7afb41d79f8d51eff96a4ba29aca86e65005d10"
+    },
+    {
+      "path": "art-direction.js",
+      "bytes": 11527,
+      "sha256": "6987d0b1e8a3d13ee3fbafa8efa1e652378a6cd4eb80b1befeec2e8dad476167"
+    },
+    {
+      "path": "assets/art-v016/bag.webp",
+      "bytes": 305150,
+      "sha256": "cc7360ceb5105f8cae1584a48ee5c158a4856f76c0f2193c18534435b52497e0"
+    },
+    {
+      "path": "assets/art-v016/bus.webp",
+      "bytes": 198812,
+      "sha256": "f9711fe22833e6ec277491ead6825ae3b5b5374d48449f75fb75cdc14095e5b1"
+    },
+    {
+      "path": "assets/art-v016/hall-seated.webp",
+      "bytes": 145638,
+      "sha256": "fcbea1d6d684764e68ea6ab586a142661453a2d93334ec6ffd7f8f6efb86fada"
+    },
+    {
+      "path": "assets/art-v016/hall-standing.webp",
+      "bytes": 115470,
+      "sha256": "4e4ebf91ef841ef72baffbbcc730616eff29883393f6ef403524b9ebed4aa1fd"
+    },
+    {
+      "path": "assets/art-v016/home.webp",
+      "bytes": 192472,
+      "sha256": "a5826db6d48969756d4b49857dafd93de3bb5baf1a5650d54fbb49720013068b"
+    },
+    {
+      "path": "assets/art-v016/office.webp",
+      "bytes": 209172,
+      "sha256": "7adac017487c7ab45eafb5ed409f2f8492300e545549131c78733a830d2462c1"
+    },
+    {
+      "path": "assets/art-v016/reunion.webp",
+      "bytes": 199966,
+      "sha256": "a79c8a472acdc2afe3aaa7daa1c5d23aaed6dd237bbe0c9e3b0bbd4f0961b758"
+    },
+    {
+      "path": "assets/art-v016/stop.webp",
+      "bytes": 299036,
+      "sha256": "bc3c8a2e56b23824d1f074a61aea2db06c6f9ddf2190e6ef9301f84d388f2343"
+    },
+    {
+      "path": "assets/art-v016/street.webp",
+      "bytes": 291544,
+      "sha256": "8edcc03e2e46ee787439cd85fe1c8ec17f7fc471a2efbef2b948d243356ef50a"
+    },
+    {
+      "path": "assets/art-v016/train.webp",
+      "bytes": 158090,
+      "sha256": "df49ad1e56086f222ab577cbe0625285a64fa8103afd0812b8b23f5469b36ba7"
+    },
+    {
+      "path": "assets/art-v016/transfer.webp",
+      "bytes": 259776,
+      "sha256": "297352b659deabb2ab63cb78645972d68db2a8309d3d10f37508354b8caca751"
+    },
+    {
+      "path": "assets/art-v017/kitchen-open.webp",
+      "bytes": 173646,
+      "sha256": "15e2a573a29170759eab869bade9dafcb6045d86304b067b6ab23df1156ea4c8"
+    },
+    {
+      "path": "assets/art-v017/kitchen.webp",
+      "bytes": 165834,
+      "sha256": "f6ea56508c0a9a0528f524b9c75569abfae88a47e45d713c60b1cc2136e4b93e"
+    },
+    {
+      "path": "assets/art-v017/menu-foods.webp",
+      "bytes": 301906,
+      "sha256": "26694dd0a695d7a8a63b1444d72a41fa0c14d292f629b8e7cab8408086997846"
+    },
+    {
+      "path": "assets/art-v017/office-noon.webp",
+      "bytes": 202632,
+      "sha256": "8f8f1e95cc9fa15028affca8a818b4342948726c5549de1d5598f4ac54afc92a"
+    },
+    {
+      "path": "assets/art-v017/restaurant.webp",
+      "bytes": 207242,
+      "sha256": "f1f130172c19f9e7915d0b0b4cbb4935db3992d39e90213e9ac83ee0fea5be2c"
+    },
+    {
+      "path": "assets/art-v017/rice-empty.webp",
+      "bytes": 112726,
+      "sha256": "85354b080ad2d668ddd1886f22f6a143402b5b53ee1921ca9b8136f79e587c24"
+    },
+    {
+      "path": "assets/art-v017/rice.webp",
+      "bytes": 152156,
+      "sha256": "fd597393ab291c6d41871238f08d6f612a13843f94296739e3465fa2ae6a5e61"
+    },
+    {
+      "path": "assets/art-v017/sides-eaten.webp",
+      "bytes": 223930,
+      "sha256": "9c047f1fa232b000ae6c47209367080f4ca5a3a68634d92b86c985ffa5af56ce"
+    },
+    {
+      "path": "assets/art-v017/sides.webp",
+      "bytes": 340688,
+      "sha256": "4879ba5d87623edd11678e07990fc72ff0c3c260d7e7395acec93d5589d84699"
+    },
+    {
+      "path": "assets/art-v017/soldout.webp",
+      "bytes": 291752,
+      "sha256": "6f5b6d3f6ba0e4aa00cc931ac61d7d1f73232ed0e9641e5dce29fb8dd23cac94"
+    },
+    {
+      "path": "assets/art-v017/stew.webp",
+      "bytes": 351204,
+      "sha256": "82cf69260925296e207d62fc9d939d5819f2e6babbcc7aca97d9353bd4e0bf79"
+    },
+    {
+      "path": "assets/art-v018/bathroom.webp",
+      "bytes": 145062,
+      "sha256": "b883378124395f9b031b4a5f5a6794271eccac5256edbb519f56fe54ab929e1d"
+    },
+    {
+      "path": "assets/art-v018/friend-entry.webp",
+      "bytes": 126308,
+      "sha256": "b7fadbf28c57136821f53135ac4a0c20092c79cd9dac6e4164b9d4f6d5ca8555"
+    },
+    {
+      "path": "assets/art-v018/friend-table.webp",
+      "bytes": 130998,
+      "sha256": "b7a25f74a4ad8077f070c2dd0500a7769703ed73d3b59198bbc266486de35587"
+    },
+    {
+      "path": "assets/art-v018/office-rain.webp",
+      "bytes": 164686,
+      "sha256": "ccf474c00f299559b9295d79ae429d1686f53bf16c56f1b889cf09145f82af0f"
+    },
+    {
+      "path": "assets/art-v018/puddle.webp",
+      "bytes": 186832,
+      "sha256": "3693810c5c828dc414532ae84a00cb84dbfad46817889c3c6bf028bf8d38de77"
+    },
+    {
+      "path": "assets/art-v018/rain-path.webp",
+      "bytes": 423882,
+      "sha256": "ec260e4661a37730a0e99cadb6c1ad81c588cf0fa9edc65c21883fa6f87d6f47"
+    },
+    {
+      "path": "assets/art-v018/shoes.webp",
+      "bytes": 262338,
+      "sha256": "d9a65e050e456c16bdb41c872a38cba073c1b1e3a42642b709ab351f4bfe7d7d"
+    },
+    {
+      "path": "assets/art-v018/shop-counter.webp",
+      "bytes": 328420,
+      "sha256": "70fddfa4a20e8ac26f66de052ad2b22fec5e4f4ee3a3934b58d9ad22da46e54a"
+    },
+    {
+      "path": "assets/art-v018/shop.webp",
+      "bytes": 355120,
+      "sha256": "6c42a0946eaf932e65a96e5bef838494c2db5e5120cf4c97f15f04c4f649fcf9"
+    },
+    {
+      "path": "assets/art-v018/snacks.webp",
+      "bytes": 208694,
+      "sha256": "bc1749240918f4528f9085b6f5e938089c4f7e54dcbbce0f2206f9cd10246489"
+    },
+    {
+      "path": "assets/art-v018/socked-feet-wet.webp",
+      "bytes": 247904,
+      "sha256": "7791043f65658bf4ba6a8d72bc0ec93cc04df5be3fa4536dd4dc91209386cfc4"
+    },
+    {
+      "path": "assets/art-v018/socked-feet.webp",
+      "bytes": 326656,
+      "sha256": "9610edb60b556bd57a195db94664fa8e9bc31cd735d29ae23b78fc8028164c21"
+    },
+    {
+      "path": "assets/art-v018/socks.webp",
+      "bytes": 287980,
+      "sha256": "e76909c810e21c46445d941c346558633274669fdcd27db897f98209f1423295"
+    },
+    {
+      "path": "assets/art-v018/stop-rain.webp",
+      "bytes": 407506,
+      "sha256": "9735af125354f0cdf6356eeba894e62271ca9a74d6ca848c9ed389177ad98f60"
+    },
+    {
+      "path": "assets/art-v018/towel.webp",
+      "bytes": 226428,
+      "sha256": "4940dddb23f7c60d91c7ce83c1212488cb7ba8a415df0b60111ed0ae7e860628"
+    },
+    {
+      "path": "assets/art-v018/umbrella-canopy.webp",
+      "bytes": 250994,
+      "sha256": "79acd6bfa408dc7f99d6dc58c393b929e2a0fcf60123a6caf9ca619c6dbf4396"
+    },
+    {
+      "path": "assets/art-v018/umbrella-closed.webp",
+      "bytes": 45454,
+      "sha256": "a5eb900d38839b5cf35bf2d2193c9c4373da6bbce6305a251b6eb91cd48df4e0"
+    },
+    {
+      "path": "assets/art-v018/umbrella-drying.webp",
+      "bytes": 183062,
+      "sha256": "bcd673b09790e64d19be4e0f581da31c64e906690960624731111cbec0bbfe3a"
+    },
+    {
+      "path": "assets/art-v019/hall-glance.webp",
+      "bytes": 185376,
+      "sha256": "bd9de14e644c44bf5ca3d21e353715b21253d5da7af782d0f608ee11dd06115c"
+    },
+    {
+      "path": "assets/art-v019/meal-coworker.webp",
+      "bytes": 293800,
+      "sha256": "02dd4d1aba302976efaad89cbc26ff04a051c0321f61ee612b7a0baae7480491"
+    },
+    {
+      "path": "assets/art-v019/meal-full.webp",
+      "bytes": 236606,
+      "sha256": "4b3224ac70c622ece585f9d5ac1daa0f3d259a4a271e0673d5bad6b502376404"
+    },
+    {
+      "path": "assets/art-v019/meal-leftover.webp",
+      "bytes": 252572,
+      "sha256": "731f84eb582ebdfa7d3dc0d511e41b9f38c55b4d463366a734f53787bd32bd5a"
+    },
+    {
+      "path": "assets/art-v019/office-desk-side.webp",
+      "bytes": 234176,
+      "sha256": "d6b8e00752610d3364de01ff563fa30b625dfc05795d888a1b43d3128bc2fa12"
+    },
+    {
+      "path": "assets/art-v019/platform-return.webp",
+      "bytes": 215210,
+      "sha256": "7f9e8e68670de7106a00fe7e7ebedb0f75e9ca394670d8f450f85cf543b3d0d7"
+    },
+    {
+      "path": "assets/art-v019/platform.webp",
+      "bytes": 258108,
+      "sha256": "fb85aca248bca9f5baa28fa74ccdaf871c4916f6fde56b262ced52b0615ec40b"
+    },
+    {
+      "path": "assets/art-v019/pork-restaurant.webp",
+      "bytes": 203854,
+      "sha256": "22d322fa323f6dc6f003b6d33dc4f27dacbc5749f04d04df6975db59f8d2807d"
+    },
+    {
+      "path": "assets/art-v019/train-open.webp",
+      "bytes": 154634,
+      "sha256": "a2ef02d39217b37a7943aabf34d6c6477bbac4f75f60966f4026bfdd2282c351"
+    },
+    {
+      "path": "assets/art-v019/train-station.webp",
+      "bytes": 155800,
+      "sha256": "20c87858e8e7578337559e9aa646d96f4f436448d5e088d6de0fb8d8a2ef94f9"
+    },
+    {
+      "path": "assets/art-v020/bus-seated-night.webp",
+      "bytes": 311222,
+      "sha256": "9523446f2faf75afbc685bff2e50e18bc0f622b501eb418235d8ffd040f58749"
+    },
+    {
+      "path": "assets/art-v020/bus-seated.webp",
+      "bytes": 402878,
+      "sha256": "8daff45233d1cbdfe40aec4a92937be19c0270428e6e718b6ddbebbe2db2be02"
+    },
+    {
+      "path": "assets/art-v020/meal-open.webp",
+      "bytes": 391362,
+      "sha256": "6110ff2522e6e42fa848e914f8852290060f9f45881e50f534c1afc4bbf67844"
+    },
+    {
+      "path": "assets/art-v020/meal-wrapped.webp",
+      "bytes": 275182,
+      "sha256": "81e8f298e0ec50c0dcc343b13750d6834c627691db8a94809328015770f028f8"
+    },
+    {
+      "path": "assets/art-v020/stop-night-arrived.webp",
+      "bytes": 418574,
+      "sha256": "f86cd151783d8644b6e296ac16ca27c792c98487b5303b883b6228862f9cbc15"
+    },
+    {
+      "path": "assets/art-v020/stop-night.webp",
+      "bytes": 464344,
+      "sha256": "6eeef5eea87766a7408184a6625f8225602dada304597c3ef454e0a7de84fc1e"
+    },
+    {
+      "path": "assets/art-v020/store-night-counter.webp",
+      "bytes": 371136,
+      "sha256": "f6c0e4eceb19cc6ec6589891787dfc89d196d7f9b3c8529b6776e8779d8d22a8"
+    },
+    {
+      "path": "assets/art-v020/store-night-shelf.webp",
+      "bytes": 409470,
+      "sha256": "5a6c54bc47fed161f950ddb315651aa670cd0192b7ffaf60e2b05cc2c676fa16"
+    },
+    {
+      "path": "assets/art-v020/store-window-dry.webp",
+      "bytes": 413424,
+      "sha256": "39085727b3b35ed49a62a1d563b5c9ee73fa0cfd03e45fbe97e5fe600bee66dd"
+    },
+    {
+      "path": "assets/art-v020/store-window-night.webp",
+      "bytes": 463276,
+      "sha256": "6d9c5d97942cdfb5f9cc034e6d377e5a13c02dd92128ca39b0f4c85d8a402e28"
+    },
+    {
+      "path": "assets/art-v021/cup.webp",
+      "bytes": 181792,
+      "sha256": "7e948185bc334086129d7795600751a706df0fbd144047cbdad56e3b9c84274e"
+    },
+    {
+      "path": "assets/art-v021/hand-grip-v2.webp",
+      "bytes": 250718,
+      "sha256": "618f5a5269cabdb1afc6c6d4bd4b1d80b6368463f1f93a05645a1faba4308042"
+    },
+    {
+      "path": "assets/art-v021/hand-grip.webp",
+      "bytes": 174834,
+      "sha256": "16ad1c041ecf0bd7242cf4054c533c2ef4c1d4436be85e0bfc352fe8a0775998"
+    },
+    {
+      "path": "assets/art-v021/hand-open.webp",
+      "bytes": 234950,
+      "sha256": "405a5a588fd092fe58f5c6681cc6034ac9de8e05cc9100a545505d6d27a089f8"
+    },
+    {
+      "path": "assets/art-v021/hand-parent-support.webp",
+      "bytes": 149102,
+      "sha256": "8f20e77868529c669baa28353cb68991ee400548be0f5da3dd24cc62a8aa4363"
+    },
+    {
+      "path": "assets/art-v021/hand-phone-left.webp",
+      "bytes": 201092,
+      "sha256": "cea972998a83ce1ce5ee49183756dc64c292d982faaf463932e3407ce95c7d50"
+    },
+    {
+      "path": "assets/art-v021/hand-phone-right-draft.webp",
+      "bytes": 147356,
+      "sha256": "d8e4b3e10a4aba28fc3f8bcf66a4089ecddf48f30dd3106e5d9a370928c947eb"
+    },
+    {
+      "path": "assets/art-v021/hand-phone-right-revision-draft.webp",
+      "bytes": 142632,
+      "sha256": "1131ae116f7b9ef2e1192b1822a3f370e2fe0280b9fab7f5e24e93c0190c67c9"
+    },
+    {
+      "path": "assets/art-v021/hand-phone-right.webp",
+      "bytes": 147356,
+      "sha256": "d8e4b3e10a4aba28fc3f8bcf66a4089ecddf48f30dd3106e5d9a370928c947eb"
+    },
+    {
+      "path": "assets/art-v021/hand-pinch.webp",
+      "bytes": 175912,
+      "sha256": "eee94f5470034cc1bd73bb4ed73c96044636d4463dcfdc5cf2abd3ce1f413f6e"
+    },
+    {
+      "path": "assets/art-v021/hand-rest.webp",
+      "bytes": 195558,
+      "sha256": "83e44e9aa350db5456a7e844b6a6bdd2cdd37532b6715d522eef41352a12b452"
+    },
+    {
+      "path": "assets/art-v021/hand-support.webp",
+      "bytes": 248634,
+      "sha256": "2c9f9a2b880026d89e378fd38d924219a34a6d28e573b091ebd8158678d4c27e"
+    },
+    {
+      "path": "assets/art-v021/hand-touch.webp",
+      "bytes": 173524,
+      "sha256": "2412cedd2d31fe96733976c4b493f0138148b04a7861f060a464cfbe1cf56672"
+    },
+    {
+      "path": "assets/art-v021/phone-back.webp",
+      "bytes": 187538,
+      "sha256": "5f03517a890a0a2169f9fcd4329c68f6ef161cde50aeea4ca053f137fd7ac44a"
+    },
+    {
+      "path": "assets/art-v021/phone-front.webp",
+      "bytes": 126282,
+      "sha256": "f4738e13262f41d4c6794fbb7ce630244e1dd83ce2a8ef188865ae0511820fbe"
+    },
+    {
+      "path": "assets/art-v021/sleeve.webp",
+      "bytes": 164198,
+      "sha256": "2689850103dee8eb4b13b09e45bd17d3e67483096cd8429cc26549a83e38ff2d"
+    },
+    {
+      "path": "assets/art-v022/hand-grip.webp",
+      "bytes": 121326,
+      "sha256": "9c971a038df4a50ca6b9f414f72881863578f57d80bf290bf01b5564860cd03d"
+    },
+    {
+      "path": "assets/art-v022/hand-umbrella.webp",
+      "bytes": 128180,
+      "sha256": "3503f6a76f7aa13100ba59dad1db3047e869462c531ff71965d21875f3e193cb"
+    },
+    {
+      "path": "assets/art-v023/bus-day.webp",
+      "bytes": 423672,
+      "sha256": "37eab76329cfd6c1c06b7d252221fc6929474fa3fa7c47a82934319f31008885"
+    },
+    {
+      "path": "assets/art-v023/empty-bowl.webp",
+      "bytes": 197638,
+      "sha256": "d6d80cb5801716ae9cb3389921e32b9e961b66e010a87f6e1ff4b572415b26db"
+    },
+    {
+      "path": "assets/art-v023/friend-kitchen.webp",
+      "bytes": 221154,
+      "sha256": "3caf0b8027d75987401c69b67ff956721c547cfdae21c9d02010b0b5dab54f5c"
+    },
+    {
+      "path": "assets/art-v023/glass-full.webp",
+      "bytes": 261086,
+      "sha256": "b8d89f91b06c24d8016290084940a0513de9bd8e261e84145714163f47ceff52"
+    },
+    {
+      "path": "assets/art-v023/glass-sip1.webp",
+      "bytes": 169226,
+      "sha256": "fc7ce72c5d326bcc27121d57453544ebe13c4fe2b7ab2e041133142686cdc567"
+    },
+    {
+      "path": "assets/art-v023/glass-sip2.webp",
+      "bytes": 207858,
+      "sha256": "3d75ce284f323c798349d069ea87cac239bbd63257151c7cd1220940ae5c4198"
+    },
+    {
+      "path": "assets/art-v023/hall-seated-day.webp",
+      "bytes": 246866,
+      "sha256": "f4fa7c7e031cdbc2d2bb7d7ee21756feb1e8277ae61d40dfb5186818374e3bc9"
+    },
+    {
+      "path": "assets/art-v023/hall-standing-day.webp",
+      "bytes": 246248,
+      "sha256": "0ed5468694b82b08946ca0e1ac3e1b441807705407dca79902d30f689960ae1d"
+    },
+    {
+      "path": "assets/art-v023/home-curtain.webp",
+      "bytes": 276240,
+      "sha256": "9ac58c97057d7674ea6afe443e54cca15257e18c449ef697f9592e2d1245377f"
+    },
+    {
+      "path": "assets/art-v023/home-day.webp",
+      "bytes": 361410,
+      "sha256": "7280d84cadea6c96d24af4b1ff1db7e58decd8565a3262182c75f36fcda6ab5a"
+    },
+    {
+      "path": "assets/art-v023/laundry-running.webp",
+      "bytes": 295078,
+      "sha256": "3c400990fa031db4083771e2af510984417af143967702a1644d559ec1ca953f"
+    },
+    {
+      "path": "assets/art-v023/laundry-shirt.webp",
+      "bytes": 354820,
+      "sha256": "e4f6a5aa90cf5019465691d3fd07d195a71802d3cfc75375333b5f01d6959299"
+    },
+    {
+      "path": "assets/art-v023/laundry.webp",
+      "bytes": 384276,
+      "sha256": "24b03db70d64742f6a33d4759131d2f8aad32de9c888da5c0c0bc878cbcdfccb"
+    },
+    {
+      "path": "assets/art-v023/lunch.webp",
+      "bytes": 288510,
+      "sha256": "1b8a06a6369490373056893f641882433bf7cc4a97979eb125bd636a053304a6"
+    },
+    {
+      "path": "assets/art-v023/parent-meal.webp",
+      "bytes": 315748,
+      "sha256": "5170667830df02ceca14bf8e799b0d999e2f9342279b8e05e0f15133df565e12"
+    },
+    {
+      "path": "assets/art-v023/rack.webp",
+      "bytes": 250088,
+      "sha256": "42602cea0794a24a3026bff202337e616ae312c88a98d0857dd5cc892b798f4a"
+    },
+    {
+      "path": "assets/art-v023/stop-day.webp",
+      "bytes": 542086,
+      "sha256": "b1a0d83f9969468e5b7485ceea3a95ea66cf422b217e69f7d5fa416334eca476"
+    },
+    {
+      "path": "assets/art-v023/street-day.webp",
+      "bytes": 560030,
+      "sha256": "81f421a09a1220abd1b5acc7f60a4d2191e653c9735eae944bfaa8da7a1e688f"
+    },
+    {
+      "path": "assets/art-v023/striped-sock.webp",
+      "bytes": 301734,
+      "sha256": "f86ef1fb5acd71dad9aefdaf37ba1a20309af6f2cac5681f27a3ef4b2dcc9870"
+    },
+    {
+      "path": "assets/art-v023/window-day.webp",
+      "bytes": 354644,
+      "sha256": "90ffac7aab67309cfaba4b1242429496ddb0b20211ad942af25933db346d5a38"
+    },
+    {
+      "path": "assets/art-v023/window-evening.webp",
+      "bytes": 302006,
+      "sha256": "9c08179c03c7b187b80811af5c10816ad439dc273118bc772d827ebcebc01dbb"
+    },
+    {
+      "path": "assets/art-v024/crossing.webp",
+      "bytes": 499966,
+      "sha256": "5cee429181423bfbaf8af3bd0d7236b37ee18b1148aa64801d5c0fbeca2b0c83"
+    },
+    {
+      "path": "assets/art-v024/grocery-big.webp",
+      "bytes": 270626,
+      "sha256": "f02c2f225632634e4daa3385dcb7ba3b3f43e5073d146723c3c3eac0f82ed6ac"
+    },
+    {
+      "path": "assets/art-v024/grocery-small.webp",
+      "bytes": 131378,
+      "sha256": "25ad5fb5eec6ae5495942239424ab98b31489dace333aeeec5f5224769e28c24"
+    },
+    {
+      "path": "assets/art-v024/kitchen-open-day.webp",
+      "bytes": 341400,
+      "sha256": "f1677f7552841ed84f2658c3fea6824a5dc3988015f9dc7413323c8eb0a70267"
+    },
+    {
+      "path": "assets/art-v024/market.webp",
+      "bytes": 288952,
+      "sha256": "dfc5f58844a4f9b4c98adb4c1b72575d788084263d9fe37566112759b7a38da7"
+    },
+    {
+      "path": "assets/art-v024/rack-empty.webp",
+      "bytes": 165212,
+      "sha256": "e02776e9ab07cf4efc60b4420f1a74d3803632fddde43b3fe22a614f1ca31496"
+    },
+    {
+      "path": "assets/art-v024/snacks-folded.webp",
+      "bytes": 295164,
+      "sha256": "4255e7939de337e6ab9c6d01a1829324f2e78fd6911748a5ab79bcf46423cadd"
+    },
+    {
+      "path": "assets/art-v024/snacks-open.webp",
+      "bytes": 327988,
+      "sha256": "0248de21672b5f45210eb8a63ddeb43d4a5976aaa8dfb49b999aa8dbcd90116d"
+    },
+    {
+      "path": "assets/art-v025/bibim-finished.webp",
+      "bytes": 271972,
+      "sha256": "4490df1df330797d0065435cca047d94b634b5f94a823b2186006297e6e83ec9"
+    },
+    {
+      "path": "assets/art-v025/bibim-noodles.webp",
+      "bytes": 313226,
+      "sha256": "5601c5de5ca00ddeb31acb02ce8ad92fd65b44a0259b22a04c9e2df760d7c745"
+    },
+    {
+      "path": "assets/art-v025/elbow-support-v2.webp",
+      "bytes": 208878,
+      "sha256": "196ca0bf2fdb879eeb6696474c235734d459b1f719d42d611d8fbf0fbf475c56"
+    },
+    {
+      "path": "assets/art-v025/elbow-support.webp",
+      "bytes": 338940,
+      "sha256": "935507f281af949cf6de79275848719262aa8b527848d605546cdb6bf487e7f1"
+    },
+    {
+      "path": "assets/art-v025/noodle-restaurant.webp",
+      "bytes": 334344,
+      "sha256": "e2f05728acbd142a706dd33336ccb5ec5b74e53bb0f9fbbf6206a2f693b9704b"
+    },
+    {
+      "path": "assets/art-v025/warm-finished.webp",
+      "bytes": 192086,
+      "sha256": "4c79458d08d107fc1dde0537347464d0e2b002d7c8ceaa7ade168155e70d6210"
+    },
+    {
+      "path": "assets/art-v025/warm-noodles.webp",
+      "bytes": 304030,
+      "sha256": "83996700e6e7aff975f648aef8aad60630bfb004a5543e76cc666cece989e25c"
+    },
+    {
+      "path": "assets/art-v026/cable-short.webp",
+      "bytes": 94990,
+      "sha256": "d0437b53ee4d1c165a6730aa216468a4a3c6cb8db7a26a78feb5a082c5b7beaf"
+    },
+    {
+      "path": "assets/art-v026/home-bed-desk.webp",
+      "bytes": 310068,
+      "sha256": "3b5146840c776fc1022c2415343e70f8477a8386a7465b8c2a5da08c69810e98"
+    },
+    {
+      "path": "assets/art-v026/parcel-open.webp",
+      "bytes": 230380,
+      "sha256": "12d8f6f6e7886680f7f44f3b8f566c870a8cc04425f090207e7ffd89f2029e38"
+    },
+    {
+      "path": "assets/art-v026/parcel-sealed.webp",
+      "bytes": 205796,
+      "sha256": "d3d11f38c74e48e25926536aaee9cc7c4016552ec2ec850442f3541f851a3abc"
+    },
+    {
+      "path": "assets/art-v027/exit-construction.webp",
+      "bytes": 397678,
+      "sha256": "95ad11ba81fd2478812dc4a048a8e10004e54186d71b4bc7ea79db2675afa16a"
+    },
+    {
+      "path": "assets/art-v027/hand-strap-wrapped.webp",
+      "bytes": 398932,
+      "sha256": "5ffea34ec329b2371a2b02ad1856ea5bb5529d3fd460303bed613711227f4bee"
+    },
+    {
+      "path": "assets/art-v027/opposite-exit-evening.webp",
+      "bytes": 625188,
+      "sha256": "d187e3158f5b8ffcbddb1e0b8f2e995ad2d1f26c5f3bd008e9cd08aee993485d"
+    },
+    {
+      "path": "assets/art-v027/opposite-exit-night.webp",
+      "bytes": 530986,
+      "sha256": "095914ef180c6b194fb3b6c192a187daa23f6f2186ed57f6aac14ef20bd2757f"
+    },
+    {
+      "path": "assets/art-v028/parcel-folded.webp",
+      "bytes": 253776,
+      "sha256": "d4d2baac207b9d51fb3fe59a58ca686f986373b8a71806dd93a16454426fb703"
+    },
+    {
+      "path": "assets/art-v029/bottle-closed.webp",
+      "bytes": 179186,
+      "sha256": "13a72961a2d46fdff7b9467aa244760798a04d4ebe6e2adabc71abe8e5f4f056"
+    },
+    {
+      "path": "assets/art-v029/bottle-open.webp",
+      "bytes": 196094,
+      "sha256": "a7131c29b1185623d9042a9267cf346c74868a91cd863d71ac1a2e4c2c49965e"
+    },
+    {
+      "path": "assets/art-v029/coworker-jacket.webp",
+      "bytes": 330198,
+      "sha256": "30e9a1728de57bf8a348d868f85086d881f0783deb9e7d233d4918b0814e903d"
+    },
+    {
+      "path": "assets/art-v029/hand-mouth.webp",
+      "bytes": 257334,
+      "sha256": "5cec81bbdbc67e90f41ed5dad6f0e0973ef704f836e6e7608b109dcdfb121aaf"
+    },
+    {
+      "path": "assets/art-v029/kimbap-opened.webp",
+      "bytes": 183506,
+      "sha256": "8cab70c0dfd6976bf5218008ded7f27aa7ccdef56465806baf2543c17565bb05"
+    },
+    {
+      "path": "assets/art-v029/kimbap-shop-night.webp",
+      "bytes": 426908,
+      "sha256": "87a2d39e21382d74967c707f45335e5c9cf540d15e016d63524c767932f2635c"
+    },
+    {
+      "path": "assets/art-v029/kimbap-wrapped.webp",
+      "bytes": 186838,
+      "sha256": "6aaac6382acdccfc993f26ebcfdbdf01421134516d49d175d96fa36a43bac0f2"
+    },
+    {
+      "path": "assets/art-v029/seated-legs.webp",
+      "bytes": 215402,
+      "sha256": "df88d626005874b9a6bb920e8da65dd4488251b429fba1e8792cfa1f39d20d10"
+    },
+    {
+      "path": "assets/art-v030/bag-handle-held.webp",
+      "bytes": 459562,
+      "sha256": "8ab5ba38f002a7bb1ac62b928000a910c4160b389406cd6ef98c00bb6ba4efb3"
+    },
+    {
+      "path": "assets/art-v030/detergent-empty.webp",
+      "bytes": 184206,
+      "sha256": "af745d0a15a1cbb61ed1dd353c7ef56f6c48691a014ffe27a8df0fd5a5a5f690"
+    },
+    {
+      "path": "assets/art-v030/detergent-large.webp",
+      "bytes": 173904,
+      "sha256": "4fac1af2d30fdb2cdc071e98c7d068e343d1ef2d6c095538c8c676a4733c33f3"
+    },
+    {
+      "path": "assets/art-v030/detergent-small.webp",
+      "bytes": 166812,
+      "sha256": "468dda49f194ff4a1c7d672e81fe4ea8e91f675aa7fee1b9ed24ac521b005628"
+    },
+    {
+      "path": "assets/art-v030/home-entry-day.webp",
+      "bytes": 335866,
+      "sha256": "93d4f91abb2a2018204a72c2d2aac425f916dc908baf2a1d93fb1d6464e9debf"
+    },
+    {
+      "path": "assets/art-v030/market-household.webp",
+      "bytes": 274272,
+      "sha256": "b3d1b32208c66fd1244417df5edcb271c9bf8d0bef81e6d1cdb7ab0df62d7c47"
+    },
+    {
+      "path": "assets/art-v030/tissue-bundle.webp",
+      "bytes": 220088,
+      "sha256": "529a04dfe5272f1aa3d88bb5326a29f3d1f9fbe0f17d10a160b50c822866634a"
+    },
+    {
+      "path": "assets/art-v031/fridge-back-container.webp",
+      "bytes": 231566,
+      "sha256": "7bbbc26339bcbf044975f8bb526aa36d3785121a7206c9454df23a4fb7762a2f"
+    },
+    {
+      "path": "assets/art-v031/fridge-front-container.webp",
+      "bytes": 226346,
+      "sha256": "7ed25e9ce6d265c6cd50726c8b843e1070c27653a752fd46db460a62c14eb0ac"
+    },
+    {
+      "path": "assets/art-v031/home-sink-day.webp",
+      "bytes": 369846,
+      "sha256": "004116d4f6123067a4f09ba2b46c6457523411115f21a3000240ae60530c6685"
+    },
+    {
+      "path": "assets/art-v031/lunchbox-empty-body.webp",
+      "bytes": 157854,
+      "sha256": "f42d42380a847345201cf6214eed2b9f0f757d88724d12601c4892dbd0fe06c0"
+    },
+    {
+      "path": "assets/art-v031/lunchbox-lid.webp",
+      "bytes": 229948,
+      "sha256": "af64384380e03dd302694be5f2cb38caf4baa5acc5f9b7f4db21dab581caa466"
+    },
+    {
+      "path": "assets/art-v031/parent-basket-held.webp",
+      "bytes": 204964,
+      "sha256": "21379166855ab5fa53cfc5ac9b72068fb359cff7de4ab8f6da6ba556ce6c9023"
+    },
+    {
+      "path": "assets/art-v031/seated-legs-drawn.webp",
+      "bytes": 209024,
+      "sha256": "28654e76f30d34c740207410df8088b3c63aefe68b0f393d8f3a8cb1de7e5998"
+    },
+    {
+      "path": "assets/art-v032/coworker-bag-search.webp",
+      "bytes": 349326,
+      "sha256": "c33c402bb7346bf15bcc6a3cd983182c88a0d71f1cc6615d71bbe0f74e52982a"
+    },
+    {
+      "path": "assets/art-v032/home-cupboard-open-night.webp",
+      "bytes": 282648,
+      "sha256": "073d2f5e6ede118d7abb57cbd957818cb9262d427bf66dddaa6306762f64d04c"
+    },
+    {
+      "path": "assets/art-v033/bag-handle-pressed.webp",
+      "bytes": 461824,
+      "sha256": "18380ad5eaf54660db7ef6fbfcdbf3643574b7ed6375d5f21fdc1f8ee0ec95a9"
+    },
+    {
+      "path": "assets/art-v034/home-sink-night.webp",
+      "bytes": 280474,
+      "sha256": "a092645077caecdb399190820db7a4b489ba491adb386bb964fad9687d01d69f"
+    },
+    {
+      "path": "assets/art-v035/bag-umbrella-caught.webp",
+      "bytes": 470072,
+      "sha256": "42e91bd6ced037ac964043f41b91f7da0acfc8061f104e0aaef9e3ebf507ce0a"
+    },
+    {
+      "path": "assets/art-v035/opposite-exit-rain.webp",
+      "bytes": 709488,
+      "sha256": "ea54e94270fb5fe6c8763434c94146ab6e4f900e6fbfdfd40118f76b6f907e77"
+    },
+    {
+      "path": "assets/art-v035/rain-path-home.webp",
+      "bytes": 549706,
+      "sha256": "d62355b8fba94d10a925b3e4de84ea5cafe717958e619dd0dc3411d57ef37d19"
+    },
+    {
+      "path": "assets/art-v036/drink-neutral.webp",
+      "bytes": 166914,
+      "sha256": "bc53d84bf830857ea81a5cfb439b96c0f7a16b7981b9ad49bde9c8e638e7d388"
+    },
+    {
+      "path": "assets/art-v037/book-other-states.webp",
+      "bytes": 211838,
+      "sha256": "6e54cc0f2cad13a6a760a3fa8141f1865e7113e3a2c37f5f8f56b02264a1c41c"
+    },
+    {
+      "path": "assets/art-v037/books-duplicate-closed.webp",
+      "bytes": 345634,
+      "sha256": "31993f37ae39b1c49967ff54a97740b2187ee2385483600d89eeb2980d53ec0c"
+    },
+    {
+      "path": "assets/art-v037/books-duplicate-open.webp",
+      "bytes": 225358,
+      "sha256": "7bc6b4237efe32bc65cda74d02ff58dac0cfe1635641abf3dbe5c872fe25ffd4"
+    },
+    {
+      "path": "assets/art-v037/box-large-open.webp",
+      "bytes": 356954,
+      "sha256": "9c1c9fa3b5e1c46df5a956eb8edbfca1f11a63bdf5779612c3b95ca5b7f770d7"
+    },
+    {
+      "path": "assets/art-v037/hand-floor-rest.webp",
+      "bytes": 236302,
+      "sha256": "b4dfebda9bb0758af9ab150aabe85a0006f4e4473fbc2d1815e2abab87ad58cd"
+    },
+    {
+      "path": "assets/art-v037/home-bookshelf-day.webp",
+      "bytes": 389136,
+      "sha256": "0f7c5a0fa755812cc513b5636a3d4db6c8b525e43d8ee3ee967cd8e64c7fed5f"
+    },
+    {
+      "path": "assets/art-v037/home-bookshelf-floor.webp",
+      "bytes": 496282,
+      "sha256": "f977293b82ad7258a822c0155d0014b19ddd27c5fba5bc4e3574d85c54d5db2d"
+    },
+    {
+      "path": "assets/day4-lunch-photo-v1.png",
+      "bytes": 2986185,
+      "sha256": "fd65b3991cf42abe623ef523e6d3e6782453495f92a7c399cc5dba29466b1948"
+    },
+    {
+      "path": "common-props-painted.js",
+      "bytes": 7199,
+      "sha256": "7adb712bcf185d386c9aea780d65a2ea393f8d39a8ff9abb3ff339a63df583c0"
+    },
+    {
+      "path": "daily-art.js",
+      "bytes": 9279,
+      "sha256": "07732aec324f8741f2973a1832497e5ba955db9ff122a06ea0bdf7d89959945c"
+    },
+    {
+      "path": "day10-painted.js",
+      "bytes": 8691,
+      "sha256": "1ac5fe863465e7d6366b7f8147a41a96ca1eaa876d8919c25201841724152766"
+    },
+    {
+      "path": "day10.js",
+      "bytes": 8506,
+      "sha256": "0da82fe2fdcc4faf4d0bd388c534ad9381f231a6144e7092ce7efeabcd5a359c"
+    },
+    {
+      "path": "day11-mail-painted.js",
+      "bytes": 7594,
+      "sha256": "d79979f69a35d70d01872657a1fa549cb50700b82ac8c4f6e2e174c9b186915c"
+    },
+    {
+      "path": "day11-painted.js",
+      "bytes": 9286,
+      "sha256": "696222dbfcc5126ed852e1a507f98eefd10f7018c76f3e0d417511390cfe702c"
+    },
+    {
+      "path": "day11.js",
+      "bytes": 9815,
+      "sha256": "a51c6e290adc9160933adf0da665fc3bb3d940d96309254ad22bb9eda04a627d"
+    },
+    {
+      "path": "day12-painted.js",
+      "bytes": 9901,
+      "sha256": "c6a349338848141a8cfbe2f9983d810bdcb1fa74148945a4e973b7108493a150"
+    },
+    {
+      "path": "day12-phone-painted.js",
+      "bytes": 1768,
+      "sha256": "ae246cbf69dcc27df12d70e25d14e258b7ca015f181f85f696ac10b29a0fff91"
+    },
+    {
+      "path": "day12.js",
+      "bytes": 11466,
+      "sha256": "bedc117bdcaa01b83f9bd7b08e0f3b053184fdb4d619adcd7d37b566e278e0f5"
+    },
+    {
+      "path": "day13-painted.js",
+      "bytes": 11096,
+      "sha256": "77c8489c4a3f6675d3e5307f577f73f3301e4a569ce1be7fc8b6b309058170fa"
+    },
+    {
+      "path": "day13-phone-painted.js",
+      "bytes": 3893,
+      "sha256": "2e332b334360e2161f2a5f37667366638f028e0fe9674d80f6db4b3ad2167adf"
+    },
+    {
+      "path": "day13.js",
+      "bytes": 13782,
+      "sha256": "78c4dae00aba8d0af1621033c8701f3e18a3ab334dd92bbd2d88ef57b5930fd0"
+    },
+    {
+      "path": "day14-painted.js",
+      "bytes": 12077,
+      "sha256": "67371d848b1da139fa200ea3399b110071826579ec4363e0cba6ff88f52cef3a"
+    },
+    {
+      "path": "day14-phone-painted.js",
+      "bytes": 2198,
+      "sha256": "a21266fa18ee836aa4d9e68a46e41eb6f3ce382537cc9c8d41838f3f750dd6a3"
+    },
+    {
+      "path": "day14.js",
+      "bytes": 14463,
+      "sha256": "97c556b002b32f47458ad42f27e53d574ab97a910e3339fd08000076603d9087"
+    },
+    {
+      "path": "day15-painted.js",
+      "bytes": 12062,
+      "sha256": "19438cc493ff14a2bbc2fbed2d66da9e501da0c52bbe73f00fcaa6a868c94284"
+    },
+    {
+      "path": "day15-phone-painted.js",
+      "bytes": 3081,
+      "sha256": "6e1995c759f907a5f3b4eaeb6879d474a30eb845d5c8e110ecb27b9d28836280"
+    },
+    {
+      "path": "day15.js",
+      "bytes": 16088,
+      "sha256": "45ee8649ac250d092bd49c7664d74f9b4be783a40f06dd1043b91e6c7b13869a"
+    },
+    {
+      "path": "day16-painted.js",
+      "bytes": 13238,
+      "sha256": "451332a20d97ca004c4a6f34acbb6e4c53a1da9552176c2dfd0f9dae407d003b"
+    },
+    {
+      "path": "day16-phone-painted.js",
+      "bytes": 2773,
+      "sha256": "ea2778546bf7f7ca306d89227ef2df42badc9ba3cf1ab1e1e7ede1f269188907"
+    },
+    {
+      "path": "day16.js",
+      "bytes": 16293,
+      "sha256": "28aa9e7cd63c4bfd48fc38bd9e3d090dfd1c450196b5d45224dc39a762467993"
+    },
+    {
+      "path": "day17-painted.js",
+      "bytes": 11594,
+      "sha256": "2b1de9b970abf6865f0133bd5a23efab586c0acd5ff6539a10809530b9457999"
+    },
+    {
+      "path": "day17-phone-painted.js",
+      "bytes": 2112,
+      "sha256": "829c4e3240616c04bba3d399277f8666424519be5dd1c75692e0bce44aac6ac8"
+    },
+    {
+      "path": "day17.js",
+      "bytes": 14359,
+      "sha256": "831016c9b15f06bc91bc6fd81ef56a311bdcd8711a9da4e391fda0d669f5aa2d"
+    },
+    {
+      "path": "day18-painted.js",
+      "bytes": 16708,
+      "sha256": "1ea4e5ffa93c2c6640975154434c8f5f6f2572bea628e955f8be5c4fcc513cc6"
+    },
+    {
+      "path": "day18-phone-painted.js",
+      "bytes": 1736,
+      "sha256": "1b248eb4c71810431c8592485dc05c1c847d86b9a71f437169f911733e1e3bf8"
+    },
+    {
+      "path": "day18.js",
+      "bytes": 14033,
+      "sha256": "ec4caf0750d93257aee26cab4b8ff4b8e7c0f7ea4d7d8d501ee35737d8ff9384"
+    },
+    {
+      "path": "day19-painted.js",
+      "bytes": 12819,
+      "sha256": "20521071deefbe3e10db051ec8d0ad76e8752964102ca3914ae91d639ede316c"
+    },
+    {
+      "path": "day19.js",
+      "bytes": 15622,
+      "sha256": "00b26f3eb9f9938908e8c5a4bb954df2f1d5574e7659607dbf8a5ba9d8207ed8"
+    },
+    {
+      "path": "day2-painted.js",
+      "bytes": 8737,
+      "sha256": "f271ef0065b7d01ddc7c1223e81686a49ff2009e00d6cad56cd60aa82ae47743"
+    },
+    {
+      "path": "day2.js",
+      "bytes": 8063,
+      "sha256": "c805b436ccdc19cc8d04511a07eb2c09e78120beaa07fa085d006d5d34468c3c"
+    },
+    {
+      "path": "day20-painted.js",
+      "bytes": 14497,
+      "sha256": "12b9412ad5969cdf2fdcba2310d195cca19e0be98711e0212cb7d33a6075b2af"
+    },
+    {
+      "path": "day20.js",
+      "bytes": 21888,
+      "sha256": "9a7c0425374ef80eb9a0e1cbc6c5f9d4ad9327265e1d5e3021060592939747ba"
+    },
+    {
+      "path": "day3-painted.js",
+      "bytes": 12418,
+      "sha256": "e4a4aba85679e1bca186aec553d09fe1699d16a9fa12f68ad9aee7db668776ec"
+    },
+    {
+      "path": "day3.js",
+      "bytes": 10831,
+      "sha256": "92a30c798e4a994feff6113b6fa0cf08b48d348f1dc14808302f529a86369a4e"
+    },
+    {
+      "path": "day4-art.js",
+      "bytes": 18763,
+      "sha256": "f7721231fe81b53d0238b383e32ef4345ae5b060be839abc4b0f2ae61c50e4d4"
+    },
+    {
+      "path": "day4-painted.js",
+      "bytes": 8083,
+      "sha256": "de5c2ab699a2e0cca524af5dddfea0f15fafc1a3ce6e34fba211554c25547773"
+    },
+    {
+      "path": "day4-phone-painted.js",
+      "bytes": 7981,
+      "sha256": "175324e2145d61415e709ff080eb2b481bf945494574599acb29e82a6e96955b"
+    },
+    {
+      "path": "day4.js",
+      "bytes": 12551,
+      "sha256": "3a6c093dddbc2f1bea5a10e878917421a492f740fbc5632f0b66ba56956d8981"
+    },
+    {
+      "path": "day5-art.js",
+      "bytes": 18221,
+      "sha256": "7369b23111ef9673f42e2c81fe181c589a292e36d7db855f25cb6c6d9bb7d90c"
+    },
+    {
+      "path": "day5-painted.js",
+      "bytes": 13184,
+      "sha256": "9e6c5c7344229749ebfa9df66977e3ed43a1304dd3aeea5f0d402b171d96142b"
+    },
+    {
+      "path": "day5-phone-painted.js",
+      "bytes": 6676,
+      "sha256": "2cb378baa0190e891012fc154e54ffc88cd3eb188bb83c97cbc16bfd3d1c66ab"
+    },
+    {
+      "path": "day5.js",
+      "bytes": 14539,
+      "sha256": "ecc294585d090e87c04efacf5dc009a3750b42d22da0fc44dbcfddc20d1bee59"
+    },
+    {
+      "path": "day6-painted.js",
+      "bytes": 14085,
+      "sha256": "f86d744f88583f81adebf0f08984b2ecf79a8fd7f143051ff8563ba78cd8583e"
+    },
+    {
+      "path": "day6-phone-painted.js",
+      "bytes": 4232,
+      "sha256": "030fa3b7066252491955797eb0afacc8830d43d10903099a7bb20a2b30ca2fc3"
+    },
+    {
+      "path": "day6.js",
+      "bytes": 19121,
+      "sha256": "8179f586a798d9d5de08581f5e58425b9bae11b599996220600eae9ff7bcad2b"
+    },
+    {
+      "path": "day7-painted.js",
+      "bytes": 14858,
+      "sha256": "1ddd78a5bf73e7bd7ac3ed3a37e3cd4636a0e0e56a73f7995c278f28a2068b92"
+    },
+    {
+      "path": "day7-phone-painted.js",
+      "bytes": 4724,
+      "sha256": "68d62468bab4d19d2e917cd668d9ff14d1904666135870ea6c84c9b1b1f87df4"
+    },
+    {
+      "path": "day7.js",
+      "bytes": 18722,
+      "sha256": "f24aa2c2ede1717ad06a719a5ee15e94c0ff12dd2f9a746a9cc10887e557eafe"
+    },
+    {
+      "path": "day8-painted.js",
+      "bytes": 9925,
+      "sha256": "1ef2ad444475680dc246c907ef218fa75d02439aee7899244cc23c3fca282c12"
+    },
+    {
+      "path": "day8-phone-painted.js",
+      "bytes": 2819,
+      "sha256": "68cb0f876f150cbd649f43259dbc66a826df1de2c8e1d5284af67f2fa34da2b0"
+    },
+    {
+      "path": "day8.js",
+      "bytes": 11544,
+      "sha256": "cc24e34b1f85862e063b73d86fcf424705ce6e36c0e9237f29a7e838cd26b552"
+    },
+    {
+      "path": "day9-painted.js",
+      "bytes": 11565,
+      "sha256": "b3b2b4972fc2a1cbe573d82739f07ad2bcf411f3f2cb1a23a60074982e6f32c4"
+    },
+    {
+      "path": "day9-phone-painted.js",
+      "bytes": 2796,
+      "sha256": "97583c15dad132fade8b3bbca5cf130072ee99cdb8a55d1630d71201f225e7fa"
+    },
+    {
+      "path": "day9.js",
+      "bytes": 11491,
+      "sha256": "2dc49d84a60b96f18673f6f492aca911e4c8e1432bedbbadf9ccabf1637caa9c"
+    },
+    {
+      "path": "game.js",
+      "bytes": 38871,
+      "sha256": "400c58f204b948b3d46a70ffc2fc0bfcee489ba58d4c37864d5184784f94a0be"
+    },
+    {
+      "path": "hallway.js",
+      "bytes": 8552,
+      "sha256": "70d13c4d93839de20af2ebd3d740036fc6172ee44e18e73328201da06ad8e750"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5749,
+      "sha256": "341ad5c9fd3879048013c68b875f48094036e5f8469a1e3c6bbe31e280979dbb"
+    },
+    {
+      "path": "rain-day-art.js",
+      "bytes": 14697,
+      "sha256": "cd4f6f0ada5068f94a0466cb08e026b89902bb9f73aeec3bcd757c7ab5e0f6c3"
+    },
+    {
+      "path": "rain-game.js",
+      "bytes": 8823,
+      "sha256": "9c2c0ae791eaa7d04f778de1146bad1817f905e74e3bcaf4527e2a2b50d0f0f8"
+    },
+    {
+      "path": "rain-painted.js",
+      "bytes": 7304,
+      "sha256": "0018fd3514fa19a5fd84890a06b5e49029073184792954958b6732a9649cf3f8"
+    },
+    {
+      "path": "scenery.js",
+      "bytes": 9920,
+      "sha256": "69ca8fabb8c0a71683e7b5f36f4b4633990bcf3478d60b3d5f5ee573d4861a34"
+    },
+    {
+      "path": "sound.js",
+      "bytes": 3890,
+      "sha256": "57dd27c85d454bd95e90cbdffa222bd3181e992c1ea357ae800b641627e02d21"
+    },
+    {
+      "path": "story.js",
+      "bytes": 9591,
+      "sha256": "86897c611504a8947366c37cb6ac427657493acb28d522d75210adde89f85697"
+    },
+    {
+      "path": "style.css",
+      "bytes": 9598,
+      "sha256": "819a089e4c326144c7083583813e776745dd08a23ae46d1e62375cc050253729"
+    },
+    {
+      "path": "work-check.js",
+      "bytes": 4484,
+      "sha256": "6ab1385d63e10c1b31cfe76ec4e296da9921ea4383ea3563bebe004e460b780a"
+    }
+  ]
+}
